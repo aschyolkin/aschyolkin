@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="848" height="310" viewBox="0 0 848 310" role="img" aria-labelledby="title description" font-family="monospace">
-<title id="title">Infrastructure Skyline · 31 вклад за год</title>
-<desc id="description">11 активных дней. Один этаж за каждый вклад. 2026-08-25 - 6, 2026-08-28 - 1, 2026-08-31 - 3, 2026-09-02 - 2, 2026-09-16 - 11, 2026-10-02 - 1, 2026-10-13 - 1, 2026-10-20 - 1, 2026-11-12 - 1, 2026-12-21 - 1, 2026-12-28 - 3</desc>
+<title id="title">Infrastructure Skyline · 33 вклада за год</title>
+<desc id="description">11 активных дней. Один этаж за каждый вклад. 2026-08-25 - 6, 2026-08-28 - 1, 2026-08-31 - 3, 2026-09-02 - 2, 2026-09-16 - 11, 2026-10-02 - 1, 2026-10-13 - 1, 2026-10-20 - 1, 2026-11-12 - 1, 2026-12-21 - 1, 2026-12-28 - 5</desc>
 <defs>
   <linearGradient id="sky" x2="0" y2="100%">
     <stop stop-color="#2b1d49"/><stop offset=".52" stop-color="#825bac"/><stop offset="1" stop-color="#ffb49a"/>
@@ -237,8 +237,8 @@
 <path d="M568 192 Q604 218 640 186" class="link" pathLength="100" stroke="#fff5b9" stroke-width="4" stroke-dasharray="7 103" style="animation-delay:-1.75s" fill="none"/>
 <path d="M640 186 Q676 224 712 198" stroke="#44306e" stroke-width="2" fill="none"/>
 <path d="M640 186 Q676 224 712 198" class="link" pathLength="100" stroke="#fff5b9" stroke-width="4" stroke-dasharray="7 103" style="animation-delay:-2s" fill="none"/>
-<path d="M712 198 Q748 224 784 170" stroke="#44306e" stroke-width="2" fill="none"/>
-<path d="M712 198 Q748 224 784 170" class="link" pathLength="100" stroke="#fff5b9" stroke-width="4" stroke-dasharray="7 103" style="animation-delay:-2.25s" fill="none"/>
+<path d="M712 198 Q748 224 784 148" stroke="#44306e" stroke-width="2" fill="none"/>
+<path d="M712 198 Q748 224 784 148" class="link" pathLength="100" stroke="#fff5b9" stroke-width="4" stroke-dasharray="7 103" style="animation-delay:-2.25s" fill="none"/>
 <rect x="50" y="120" width="26" height="10" fill="#2b1d49"/>
 <rect x="54" y="107" width="2" height="18" fill="#2b1d49"/>
 <rect x="53" y="106" width="4" height="4" fill="#fff5b9" class="light" style="animation-delay:-0s"/>
@@ -349,17 +349,17 @@
 <rect x="0" y="-11" width="36" height="11" fill="url(#windows)"/>
 </g>
 <text x="719" y="170" font-size="16" fill="#fff5b9" text-anchor="middle">1</text>
-<rect x="770" y="147" width="26" height="10" fill="#2b1d49"/>
-<rect x="774" y="134" width="2" height="18" fill="#2b1d49"/>
-<rect x="773" y="133" width="4" height="4" fill="#fff5b9" class="light" style="animation-delay:-2.5s"/>
-<rect x="760" y="154" width="48" height="83" fill="#241841"/>
-<rect x="762" y="156" width="43" height="81" fill="#493073"/>
-<rect x="797" y="156" width="9" height="81" fill="#321f58"/>
-<rect x="762" y="156" width="43" height="3" fill="#bd99fe"/>
+<rect x="770" y="125" width="26" height="10" fill="#2b1d49"/>
+<rect x="774" y="112" width="2" height="18" fill="#2b1d49"/>
+<rect x="773" y="111" width="4" height="4" fill="#fff5b9" class="light" style="animation-delay:-2.5s"/>
+<rect x="760" y="132" width="48" height="105" fill="#241841"/>
+<rect x="762" y="134" width="43" height="103" fill="#493073"/>
+<rect x="797" y="134" width="9" height="103" fill="#321f58"/>
+<rect x="762" y="134" width="43" height="3" fill="#bd99fe"/>
 <g transform="translate(765 230) scale(0.8055555555555556 1)">
-<rect x="0" y="-33" width="36" height="33" fill="url(#windows)"/>
+<rect x="0" y="-55" width="36" height="55" fill="url(#windows)"/>
 </g>
-<text x="791" y="142" font-size="16" fill="#fff5b9" text-anchor="middle">3</text>
+<text x="791" y="120" font-size="16" fill="#fff5b9" text-anchor="middle">5</text>
 <rect x="0" y="237" width="848" height="73" fill="#211634"/>
 <rect x="0" y="238" width="848" height="2" fill="#b496f4"/>
 <text x="64" y="261" font-size="13" fill="#e5dafc" text-anchor="middle">25.08</text>
@@ -375,5 +375,5 @@
 <text x="784" y="261" font-size="13" fill="#e5dafc" text-anchor="middle">28.12</text>
 <text x="25" y="292" font-size="15" fill="#fff5b9" text-anchor="start">Infrastructure Skyline</text>
 <text x="365" y="292" font-size="13" fill="#dec8ff" text-anchor="middle">1 этаж = 1 вклад</text>
-<text x="823" y="292" font-size="14" fill="#e5dafc" text-anchor="end">31 вклад за год · 11 активных дней</text>
+<text x="823" y="292" font-size="14" fill="#e5dafc" text-anchor="end">33 вклада за год · 11 активных дней</text>
 </svg>
