@@ -1,14 +1,7 @@
-# 👋 Привет! Добро пожаловать в мой GitHub
+<img src="./cursor.svg" width="100%" alt="Infrastructure Engineer × Vibe Coder">
 
-<img src="./header.png" alt="Header Image" style="width:100%; height:auto;">
+### <samp>Infrastructure by profession. Vibe coding by passion.</samp>
 
-## 💬 <span style="font-size: 16px;">Контакты:</span>
+Обычно всё начинается с «Напиши мне маленький скрипт». Через пару вечеров у него уже есть README и релизы.
 
-- 📫 **Email**: [aschyolkin@gmail.com](mailto:aschyolkin@gmail.com)
-- 💼 **LinkedIn**: [Andrey Schyolkin](https://www.linkedin.com/in/andrey-schyolkin/)
-- 📨 **Telegram**: [@asch80](https://t.me/asch80)
-
----
-
-*<span style="font-size: 12px;">✨ «Если что-то работает — это временно. Если работает хорошо, значит, вы просто ещё не обновили его.»</span>*
-
+<samp>&gt;_ <a href="https://t.me/asch80">Telegram</a> / <a href="https://www.linkedin.com/in/andrey-schyolkin/">LinkedIn</a> / <a href="mailto:aschyolkin@gmail.com">Email</a></samp>
